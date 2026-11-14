@@ -1,6 +1,0 @@
-pytest < 8.0
-
-# Simulate a Debian 10 environment
-Jinja2 ~= 2.10.0
-MarkupSafe ~= 1.1.0
-setuptools ~= 40.8.0
