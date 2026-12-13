@@ -7,8 +7,8 @@ galleryviewer \- create an HTML viewer for images
 .SH SYNOPSIS
 .
 .B galleryviewer
-.RI [ option ]...
-.IR PATHS ...
+.RI [ option ].\|.\|.
+.IR PATHS .\|.\|.
 .
 .SH DESCRIPTION
 .
